@@ -1,4 +1,4 @@
-# Data Cleaning Lab
+# Data Quality Lab
 
 Scratch space for rebuilding operational data workflows.
 
